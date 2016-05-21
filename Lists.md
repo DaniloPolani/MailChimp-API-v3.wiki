@@ -2,6 +2,8 @@
 
 In a list, you can store email addresses and contact information about your subscribers.
 
+***
+
 ### Set List ID
 
 **Method**: `setList( string $listId* )`  
@@ -12,6 +14,7 @@ In a list, you can store email addresses and contact information about your subs
     $mailchimp->setList( '<MY-LIST-ID>' );
     if ( $mailchimp->fetch()->response == 'success' ) echo 'Ok!';
 
+***
 
 ### Get current List ID
 
@@ -21,7 +24,7 @@ In a list, you can store email addresses and contact information about your subs
 
     $listId = $mailchimp->getList();
 
-
+***
 
 ### Get lists
 
@@ -35,6 +38,8 @@ In a list, you can store email addresses and contact information about your subs
 
     $lists = $mailchimp->lists( 5 )->fetch();
     print_r( $lists );
+
+***
 
 ### Create list
 
@@ -65,6 +70,8 @@ In a list, you can store email addresses and contact information about your subs
     }
     
     echo 'List ID: ' . $list->id;
+
+***
 
 ### Delete list
 
