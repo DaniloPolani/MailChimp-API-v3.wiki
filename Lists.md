@@ -37,7 +37,7 @@ In a list, you can store email addresses and contact information about your subs
 **Example**:  
 
     $lists = $mailchimp->lists( 5 )->fetch();
-    print_r( $lists );
+    print_r( $lists->details->lists );
 
 ***
 
