@@ -10,7 +10,7 @@ A campaign contains the content of your email and from MailChimp you can retriev
 **Param**: _string_ $email - Email to subscribe. If empty, it will be the last used.  
 **Param**: _string_ $status - Status of the member. Can be _subscribed_, _pending_, _unsubscribed_ or _cleaned_. **Default**: pending  
 **Param**: _array_ $fields - Fields to attach, for example FNAME and LNAME. Must be an associative array.  
-**Param**: _int_ $listId - If empty, it will be the last used or set by setList()
+**Param**: _int_ $listId - If empty, it will be the last used or set by setList()  
 **Line**: <https://github.com/DaniloPolani/MailChimp-API-v3/blob/master/src/Mailchimp.php#L382>  
 **Return**: _$this_ Instance  
 **Example**:  
