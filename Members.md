@@ -19,3 +19,17 @@ A campaign contains the content of your email and from MailChimp you can retriev
     if ( $mailchimp->fetch()->response == 'success' ) echo 'Ok!';
 
 ***
+
+### Unsbuscribe member from a list
+
+**Method**: `unsubscribe( string $email, int $listId )`  
+**Param**: _string_ $email - Email to subscribe. If empty, it will be the last used.  
+**Param**: _int_ $listId - If empty, it will be the last used or set by setList()  
+**Line**: <https://github.com/DaniloPolani/MailChimp-API-v3/blob/master/src/Mailchimp.php#L435>  
+**Return**: _$this_ Instance  
+**Example**:  
+
+    $mailchimp->setList( '<MY-LIST-ID>' )->unsubscribe( 'me@example.com' );
+    if ( $mailchimp->fetch()->response == 'success' ) echo 'Ok!';
+
+***
