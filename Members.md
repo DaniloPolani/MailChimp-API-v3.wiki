@@ -33,3 +33,16 @@ A campaign contains the content of your email and from MailChimp you can retriev
     if ( $mailchimp->fetch()->response == 'success' ) echo 'Ok!';
 
 ***
+
+### Check if member is in a list
+
+**Method**: `inList( string $email, int $listId )`  
+**Param**: _string_ $email - Email to subscribe. If empty, it will be the last used.  
+**Param**: _int_ $listId - If empty, it will be the last used or set by setList()  
+**Line**: <https://github.com/DaniloPolani/MailChimp-API-v3/blob/master/src/Mailchimp.php#L334>  
+**Return**: boolean  
+**Example**:  
+
+    var_dump($mailchimp->inList( 'me@example.com', '<MY-LIST-ID>' ));
+
+***
